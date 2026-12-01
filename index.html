@@ -13,7 +13,7 @@
 
   <!--Responsive Nav-->
 
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg py-3" style="background-color: #e3f2fd;">
     <div class="container-fluid">
       <a class="navbar-brand" href="#">Jenna Baerg</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
@@ -23,26 +23,20 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Dropdown
+              About
             </a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Action</a></li>
-              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#hobbies">Hobbies</a></li>
+              <li><a class="dropdown-item" href="#interests">Interests</a></li>
               <li>
                 <hr class="dropdown-divider">
               </li>
-              <li><a class="dropdown-item" href="#">Something else here</a></li>
+              <li><a class="dropdown-item" href="#goals">Goals</a></li>
             </ul>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
           </li>
         </ul>
         <form class="d-flex" role="search">
@@ -54,95 +48,154 @@
   </nav>
 
   <!--Hero Section-->
-
-  <div class="b-example-divider"></div>
-  <div class="container col-xxl-8 px-4 py-5">
-    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
-      <div class="col-10 col-sm-8 col-lg-6">
-        <img src="photos/pexelssunflowers.jpg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700"
-          height="500" loading="lazy" />
-      </div>
-      <div class="col-lg-6">
-        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
-          Hi, I'm Jenna!
-        </h1>
-        <p class="lead">
-          I'm an Artist, Graphic Designer, and Web Design Student and love nature, writing, and pretty much anything
-          that feeds my creativity!
-        </p>
-        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-          <button type="button" class="btn btn-outline-secondary btn-lg px-4 me-md-2">
-            See My Goals
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!--Hobbies Cards-->
-
-  <div class="container text-center">
-    <div class="row">
-      <div class="col-sm">
-        <!--Hobby Card #1-->
-        <div class="card mx-auto" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
+  <main>
+    <section id="home">
+      <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img src="photos/pexelssunflowers.jpg" class="d-block mx-lg-auto img-fluid" alt="Sunflowers" width="700"
+              height="500" loading="lazy" />
+          </div>
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+              Hi, I'm Jenna!
+            </h1>
+            <p class="lead">
+              I'm an Artist, Graphic Designer, and Web Design Student and love nature, writing, and pretty much anything
+              that allows me to feed or express my creativity!
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <a href="#goals" class="btn btn-outline-primary btn-lg px-4 me-md-2">
+                See My Goals
+              </a>
+            </div>
           </div>
         </div>
       </div>
-      <!--Hobby Card #2-->
-      <div class="col-sm">
-        <div class="card mx-auto" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
+    </section>
+
+    <!--Hobbies Cards-->
+
+    <div class="container text-center">
+      <h2 class="display-5">Hobbies</h2>
+      <section class="py-5 mb-4" id="hobbies">
+        <div class="row g-4">
+          <div class="col-sm">
+            <!--Painting Card-->
+            <div class="card mx-auto text-bg-dark h-100" style="width: 18rem;">
+              <img src="photos/baergjenna_penguinsinthesnow.jpeg" class="card-img-top"
+                alt="An illustration of penguins in the snow by Jenna Baerg">
+              <div class="card-body">
+                <h3 class="h5 card-title">Painting & Illustration</h3>
+                <p class="card-text">My current favorite things to paint or draw are birds and flowers. I work in a
+                  variety of media but watercolor and drawing digitally have recently been my favorites.</p>
+              </div>
+            </div>
+          </div>
+          <!--Writing Card-->
+          <div class="col-sm">
+            <div class="card mx-auto text-bg-dark h-100" style="width: 18rem;">
+              <img src="photos/baergjenna_stilllife.jpg" class="card-img-top"
+                alt="A photo of a dip pen, the music to amazing grace, and part of a journal that says made new on it">
+              <div class="card-body">
+                <h3 class="h5 card-title">Writing</h3>
+                <p class="card-text">I'm currently working on finishing a poetry collection and plan to write a
+                  children's book after that.</p>
+              </div>
+            </div>
+          </div>
+          <!--Photography Card-->
+          <div class="col-sm">
+            <div class="card mx-auto text-bg-dark h-100" style="width: 18rem;">
+              <img src="photos/baergjenna_royaltern.jpeg" class="card-img-top"
+                alt="A royal tern looking over its shoulder photographed by Jenna Baerg">
+              <div class="card-body">
+                <h3 class="h5 card-title">Nature Photography</h3>
+                <p class="card-text">I love to go on walks and photograph any wildlife I see. I often reference these
+                  photos for my paintings or draw inspiration from the walks for my poetry.</p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="col-sm">
-        <div class="card mx-auto" style="width: 18rem;">
-          <img src="..." class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
+      </section>
+
+      <!--Interests-->
+      <h2 class="display-5">Interests</h2>
+      <section class="py-5 mb-4" id="interests">
+        <div class="row g-4">
+          <div class="col-sm-6 mb-3 mb-sm-0">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="h5 card-title">Psychology & Art</h3>
+                <p class="card-text">I'm especially interested in how individuals express and make sense of experiences
+                  they don't have words for through creativity and art making.</p>
+                <a href="https://mcpress.mayoclinic.org/living-well/the-intersection-of-art-and-health-how-art-can-help-promote-well-being/"
+                  class="btn btn-primary">The Intersection of Art & Health</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="h5 card-title">Storytelling</h3>
+                <p class="card-text">I am especially interested in how storytelling and reading good stories profoundly
+                  impact the development of children's identity, relationships, resilience, and character.</p>
+                <a href="https://www.unicef.org/jordan/stories/power-storytelling-early-education"
+                  class="btn btn-primary">The Benefit of Reading To Children</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="h5 card-title">Nature & Design</h3>
+                <p class="card-text">I love to view nature through the lens of design and draw inspiration from what I
+                  see. I gather colors, textures, composition, and insight from nature to apply to my designs or inspire
+                  new ways of solving problems.</p>
+                <a href="https://medium.muz.li/biomimicry-in-design-takeaways-for-a-designer-8e2c537b7a78"
+                  class="btn btn-primary">Biomimicry in Design</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card">
+              <div class="card-body">
+                <h3 class="h5 card-title">Digital Gardening & Personal Wikis</h3>
+                <p class="card-text">I'm interested in digital gardening as a
+                  means to cultivate my ideas, integrate learning, and also practice web design.</p>
+                <a href="https://maggieappleton.com/garden-history" class="btn btn-primary">The History of Digital
+                  Gardening</a>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <!--Professional Goals-->
+      <!--Career Goals-->
 
-    <div class="card">
-      <div class="card-body">
+      <h2 class="display-5">Career Goals</h2>
+      <section class="py-5 mb-4" id="goals">
         <ol class="list-group list-group-numbered">
-          <li class="list-group-item">Launch my career as a professional Web Designer.</li>
+          <li class="list-group-item">Become a professional Web Designer.</li>
           <li class="list-group-item">Teach Graphic or Web Design as an adjunct professor.</li>
-          <li class="list-group-item">Publish a children's book I wrote and illustrated.</li>
+          <li class="list-group-item">Write, illustrate, and publish children's books.</li>
         </ol>
-      </div>
+      </section>
     </div>
+  </main>
+  <!--Footer-->
+  <footer class="footer mt-auto py-3 bg-body-tertiary">
+    <div class="container text-center">
+      <span class="text-body-secondary">
+        <a href="https://www.linkedin.com/in/jenna-b-583105186" class="link-dark">LinkedIn</a>
+      </span>
+      <p class="text-body-secondary">&copy; 2026 Jenna Baerg, all rights reserved</p>
+    </div>
+  </footer>
 
-    <!--Footer-->
-
-    <footer class="footer mt-auto py-3 bg-body-tertiary">
-      <div class="container">
-        <span class="text-body-secondary">
-          <a href="https://www.linkedin.com/in/jenna-b-583105186">LinkedIn</a>
-          <p>&copy; 2026 Jenna Baerg</p>
-      </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-      crossorigin="anonymous"></script>
-
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
